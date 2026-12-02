@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/%EC%A0%95%ED%98%84-%EC%9A%B0-5529493b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
 </p>
 
-> **앱 개발자인데, 앱부터 만들지 않습니다.**
+> **앱 개발자인데, 웹으로 먼저 실험합니다.**
 >
 > 사용자의 문제를 먼저 생각하고, 실험, 컨시어지, 프로토타입으로 반응을 먼저 보고, 그 뒤에 기술을 깊게 다듬으려 합니다.<br>
 > Flutter 앱을 2년 2개월간 출시, 운영하며 모바일을 혼자 맡았고, 지금은 Kotlin, Compose로 넓히고 있습니다.
